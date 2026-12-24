@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs><linearGradient id="shell" x2=".85" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#f8aed9"/><stop offset=".51" stop-color="#9b83e5"/><stop offset="1" stop-color="#90ddda"/></linearGradient><radialGradient id="body" cx=".34" cy=".27" r=".7"><stop stop-color="#fff4ff"/><stop offset="1" stop-color="#e4d5ff"/></radialGradient></defs>
+<circle cx="32" cy="32" r="27" fill="url(#body)" stroke="url(#shell)" stroke-width="5"/><path d="M15 31c.5-8 6.3-14 13.5-15" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="4"/><path d="M39 45a14 14 0 0 0 7-7" fill="none" stroke="#c6feee" stroke-linecap="round" stroke-width="3"/></svg>
